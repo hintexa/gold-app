@@ -1,4 +1,3 @@
-
 name: Update gold prices
 on:
   schedule:
